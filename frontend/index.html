@@ -4,14 +4,58 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Loan Decision Engine</title>
-  <link rel="stylesheet" href="style.css" />
-</head>
-<body>
-  <h1>Loan Decision Engine</h1>
-  <p>Testing frontend-backend connection.</p>
 
-  <button id="test-button">Test connection</button>
-  <p id="result">No connection tested yet.</p>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <div class="header">
+    <img src="logo1.jpg" alt="Logo" style="width: 90px;">
+  </div>
+
+  <div class="main">
+    <div class="info-text">
+      <h1>Vaata, kas ja kui palju<br> sa meie käest laenu saaksid!</h1>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="calculator">
+
+      <input 
+        type="number" 
+        id="amount" 
+        placeholder="Laenusumma (2000–10000)" 
+        step="100" 
+        min="2000" 
+        max="10000"
+      >
+
+      <select id="period">
+        <option value="12">12 kuud</option>
+        <option value="18">18 kuud</option>
+        <option value="24">24 kuud</option>
+        <option value="30">30 kuud</option>
+        <option value="36">36 kuud</option>
+        <option value="42">42 kuud</option>
+        <option value="48">48 kuud</option>
+        <option value="54">54 kuud</option>
+        <option value="60" selected>60 kuud</option>
+      </select>
+
+      <input 
+        type="text" 
+        id="idcode" 
+        placeholder="Isikukood" 
+        maxlength="11"
+      >
+
+      <button id="test-button">Arvuta</button>
+      <p id="result">No connection tested yet.</p>
+
+    </div>
+  </div>
 
   <script src="script.js"></script>
 </body>

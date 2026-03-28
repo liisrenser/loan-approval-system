@@ -1,13 +1,87 @@
 body {
-  font-family: Arial, sans-serif;
-  padding: 2rem;
+  font-family: 'Playfair Display', serif;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  color: rgb(33, 9, 58);
+}
+
+.header {
+  background-color: white;
+  padding: 1rem 2rem;
+}
+
+.main {
+  background-color: rgb(227, 210, 255);
+  flex: 1;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 2rem 4rem;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 6rem;
+}
+
+.info-text,
+.calculator {
+  flex: 1;
+}
+
+.info-text {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.info-text h1 {
+  margin: 0;
+  font-size: 3rem;
+  line-height: 1.2;
+  font-weight: 400;
+}
+
+.calculator {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.calculator input,
+.calculator select {
+  width: 260px;
+  padding: 0.8rem 1rem;
+  font-size: 1rem;
+  border-radius: 10px;
+  border: 2px solid rgb(116, 78, 156);
+  box-sizing: border-box;
 }
 
 button {
-  margin-top: 1rem;
+  padding: 0.7rem 1.2rem;
+  border-radius: 8px;
+  border: none;
+  background-color: rgb(116, 78, 156);
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: rgb(90, 52, 138);
 }
 
 #result {
-  margin-top: 1rem;
-  font-weight: bold;
+  margin-top: 0.5rem;
+  font-size: 1.5rem;
+}
+
+.divider {
+  width: 1px;
+  height: 400px;
+  background-color: rgb(116, 78, 156);
 }
